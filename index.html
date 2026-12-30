@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio – Maële Genet</title>
+  <meta name="description" content="Portfolio de Maële Genet, étudiante en BUT MMI à l'IUT de Tarbes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@100..700&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+<script src="js/main.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <!-- Logo -->
+    <a class="logo" href="index.html" aria-label="Maële Genet – retour à l'accueil">MG</a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" aria-current="page">Accueil</a>
+      <a href="projets.html">Projets</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" data-bg="dark">
+      <h1 class="hero__title">PORTFOLIO</h1>
+      <img class="hero__photo" src="./Images 1/maele_détourée.png" alt="Maële Genet de profil">
+      <p class="hero__name">GENET<br>MAËLE</p>
+    </section>
+
+    <!-- PRÉSENTATION -->
+    <section class="about" data-bg="light">
+      <div class="about__text">
+        <h2>Bonjour !</h2>
+        <p>Je m'appelle Maële Genet, j'ai 19 ans et je suis née à Pau.<br>
+           Je fais partie de la promo MMI Tarbes 2025-2028.</p>
+        <p><strong>Comment j'ai découvert MMI ?</strong><br>
+           Depuis petite je m'intéresse à tout ce qui touche à l'art. Je dessinais, je peignais, j'écrivais, mais je n'arrivais pas à trouver un domaine qui me correspondait vraiment. J'ai alors réalisé mon stage de 3ème dans une entreprise de design, où j'ai découvert ce domaine.<br>
+           C'est depuis ce stage que je suis passionnée et que j'aimerais en faire mon métier !</p>
+        <a class="btn" href="https://drive.google.com/file/d/1-ecplaPUVD_t8oaUA4W1kTX_cS-wLpFU/view?usp=drive_link" target="_blank" rel="noopener">Mon CV</a>
+      </div>
+      <img class="about__camera" src="./Images 1/maele_appareil_photo.png" alt="Appareil photo compact argenté">
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section class="skills" data-bg="light">
+      <h2>Mes compétences</h2>
+      <ul class="skills__grid">
+        <li><img src="./Images 2/logo_illustrator.png" alt="Adobe Illustrator"></li>
+        <li><img src="./Images 2/logo_indesign.png" alt="Adobe InDesign"></li>
+        <li><img src="./Images 2/logo_photoshop.png" alt="Adobe Photoshop"></li>
+        <li><img src="./Images 2/logo_figma.png" alt="Figma"></li>
+        <li><img src="./Images 2/logo_affinity.png" alt="Affinity"></li>
+        <li><img src="./Images 2/logo_canva.png" alt="Canva"></li>
+        <li><img src="./Images 2/logo_html5.png" alt="HTML5"></li>
+        <li><img src="./Images 2/logo_css3.png" alt="CSS3"></li>
+      </ul>
+    </section>
+
+    <!-- PARCOURS -->
+    <section class="path" data-bg="light">
+      <h2>Mon parcours</h2>
+      <div class="path__timeline">
+        <span class="path__bar" aria-hidden="true"></span>
+        <ol class="path__steps">
+          <li><span class="path__dash" aria-hidden="true"></span>
+            <p>2022-2025 : Bac STMG au Lycée Louis Barthou</p></li>
+          <li><span class="path__dash path__dash--long" aria-hidden="true"></span>
+            <p>2025-2028 : BUT MMI à l'IUT de Tarbes</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- VIDÉO + BOUTON -->
+    <section class="discover" data-bg="dark">
+      <video class="discover__video" autoplay muted loop playsinline poster="./video_montage.mp4">
+        <source src="./video_montage.mp4" type="video/mp4">
+      </video>
+      <a class="btn btn--float" href="projets.html">Découvrir</a>
+    </section>
+  </main>
+
+ <footer class="footer" data-bg="dark">
+    <div class="footer__left">
+      <a class="logo" href="index.html" aria-label="Retour à l'accueil">MG</a>
+      <div class="footer__social">
+      <a href="https://www.linkedin.com/in/ma%C3%ABle-genet-a3ab543a6/" target="_blank" rel="noopener">
+      <img src="./Images 2/logo_linkedin.png" alt="LinkedIn">
+  </a>
+      <div class="mail" tabindex="0">
+      <img src="./Images 2/logo_mail.png" alt="Adresse e-mail">
+      <span class="mail__adresse">maelegnt@gmail.com</span>
+  </div>
+  </div>
+  </div>
+    <nav class="footer__nav" aria-label="Liens du site">
+    <a href="index.html">Accueil</a>
+    <a href="projets.html">Mes projets</a>
+    <a href="contact.html">Me contacter</a>
+    <a href="mentions-legales.html">Mentions légales</a>
+</nav>
+  </footer>
+
+ 
+</body>
+</html>
